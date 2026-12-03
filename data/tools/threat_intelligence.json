@@ -1,6 +1,14 @@
 {
   "tools": [
     {
+      "name": "Dark Radar",
+      "website": "https://investigation.darkradar.com/investigate",
+      "description": "Infostealer leak search for domains, email addresses and usernames, with a free API and an MCP server",
+      "price": "Paid",
+      "online": "True",
+      "keywords": "stealer logs, credentials, osint"
+    },
+    {
       "name": "Intelligence X",
       "website": "https://intelx.io/",
       "description": "Threat intelligence search engine: email addresses, domains, URLs, IPs, CIDRs, Bitcoin addresses, IPFS hashes, etc.; it searches among darknet, document sharing platforms, whois data, public data leaks, etc.",

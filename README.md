@@ -68,6 +68,7 @@ All contributors are listed in [CONTRIBUTORS.txt](CONTRIBUTORS.txt), and more ad
 [![therren2](https://img.shields.io/badge/therren2-Contributor-FF5050.svg)](https://gitlab.com/therren2)
 [![Sense1](https://img.shields.io/badge/Sense1-Contributor-FF5050.svg)](https://gitlab.com/Sense1)
 [![vladko312](https://img.shields.io/badge/vladko312-Contributor-FF5050.svg)](https://gitlab.com/vladko312)
+[![darkradarcom](https://img.shields.io/badge/darkradarcom-Contributor-FF5050.svg)](https://gitlab.com/darkradarcom)
 
 [![](https://contributor-graph-api.apiseven.com/contributors-svg?chart=contributorOverTime&repo=noraj/rawsec-cybersecurity-inventory)](https://github.com/noraj/rawsec-cybersecurity-inventory/graphs/contributors)
 
