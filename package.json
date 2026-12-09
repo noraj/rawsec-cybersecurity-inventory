@@ -51,7 +51,7 @@
     "jquery": "^4.1.0",
     "minisearch": "^7.2.0",
     "pug": "^3.0.4",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "static-api": "^0.2.0",
     "sweetalert2": "^11.26.26",
     "tablefilter": "^0.7.19"
