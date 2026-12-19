@@ -54,6 +54,6 @@
     "sass": "^1.109.0",
     "static-api": "^0.2.0",
     "sweetalert2": "^11.26.28",
-    "tablefilter": "^0.7.23"
+    "tablefilter": "^0.7.24"
   }
 }
