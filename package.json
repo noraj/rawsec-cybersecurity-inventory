@@ -49,7 +49,7 @@
     "gulp-sass": "^6.0.1",
     "jest": "^30.5.2",
     "jquery": "^4.1.0",
-    "minisearch": "^7.2.0",
+    "minisearch": "^7.3.0",
     "pug": "^3.0.4",
     "sass": "^1.109.0",
     "static-api": "^0.2.0",
